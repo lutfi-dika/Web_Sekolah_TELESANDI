@@ -1,0 +1,22 @@
+/* ==== GLOBAL RESET (Pastikan tidak ada pembatasan scrolling) ==== */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* 🔑 KUNCI: Pastikan overflow: hidden TIDAK ADA di sini */
+  overflow-x: hidden; /* Hanya hilangkan scroll horizontal, scroll vertikal tetap aktif */
+  /* overflow-y: scroll;  (Opsional, tapi aman) */
+  font-family: "Poppins", sans-serif;
+}
+
+/* Tambahan: Pastikan semua gambar responsif */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.Jarak {
+  margin-bottom: 5%;
+  background-color: #f9fafb;
+}

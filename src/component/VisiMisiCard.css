@@ -1,0 +1,94 @@
+
+/* === SECTION WRAPPER === */
+.visi-misi-section {
+  padding: 80px 60px;
+  background-color: white;
+  text-align: center;
+}
+
+/* === JUDUL UTAMA === */
+.section-title {
+  font-size: 2.5rem;
+  color: #1e293b;
+  margin-bottom: 60px;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #6366f1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* === CARD CONTAINER (FLEX) === */
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* === CARD STYLE === */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 90px;
+  flex: 1 1 300px;
+  max-width: 1000px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* === TEKS === */
+.card h3 {
+  color: #6366f1;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.card p,
+.card li {
+  color: #475569;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.card p{
+    text-align: justify;
+}
+
+/* === LIST MISI === */
+.card ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.card ul li {
+  margin-bottom: 10px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .visi-misi-section {
+    padding: 60px 20px;
+  }
+
+  .card {
+    padding: 30px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}
